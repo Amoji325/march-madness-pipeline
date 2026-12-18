@@ -1,0 +1,5 @@
+duckdb>=1.1
+dbt-duckdb>=1.9
+pandas>=2.2
+requests>=2.32
+pytest>=8.0

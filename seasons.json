@@ -1,0 +1,17 @@
+{
+  "repo": "lbenz730/NCAA_Hoops",
+  "ref": "73de7358284a89d3819e3adfdd9c2e2037498092",
+  "snapshots": {
+    "2015-16": "NCAA_Hoops_Results_2016_Final.csv",
+    "2016-17": "NCAA_Hoops_Results_2017_Final.csv",
+    "2017-18": "NCAA_Hoops_Results_2018_Final.csv",
+    "2018-19": "2019_Final.csv",
+    "2019-20": "NCAA_Hoops_Results_3_12_2020.csv",
+    "2020-21": "NCAA_Hoops_Results_4_6_2021.csv",
+    "2021-22": "NCAA_Hoops_Results_3_31_2022.csv",
+    "2022-23": "NCAA_Hoops_Results_4_4_2023.csv",
+    "2023-24": "NCAA_Hoops_Results_3_25_2024.csv",
+    "2024-25": "NCAA_Hoops_Results_3_26_2025.csv",
+    "2025-26": "NCAA_Hoops_Results_3_15_2026.csv"
+  }
+}
