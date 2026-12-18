@@ -28,6 +28,11 @@ models:
     columns:
       - name: games
         tests: [not_null]
+  - name: home_court_by_season
+    description: Home win rate and average home margin per season (D1 vs D1, non-neutral games).
+    columns:
+      - name: season
+        tests: [unique, not_null]
   - name: dim_teams
     columns:
       - name: team
