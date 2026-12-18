@@ -10,9 +10,9 @@ GitHub (raw CSV snapshots)
 quality checks     schema, row count, nulls, valid codes, no negative scores
    │  load.py      idempotent upsert into raw.game_results + raw.load_log
    ▼
-DuckDB  raw ──► dbt staging (clean, typed) ──► dbt marts (fct_games, team_season_summary, dim_teams)
+DuckDB  raw ──► dbt staging (clean, typed) ──► dbt marts (fct_games, team_season_summary, dim_teams, home_court_by_season)
                                    ▲
-                       13 dbt data tests run on every build
+                       15 dbt data tests run on every build
 ```
 
 Runs on a daily schedule with GitHub Actions (`.github/workflows/pipeline.yml`).
@@ -31,6 +31,16 @@ The source posts a full-season snapshot every few days, and each game appears tw
 | mart | `fct_games` (one row per game) | 63,224 |
 | mart | `team_season_summary` | 3,918 |
 | mart | `dim_teams` | 392 |
+| mart | `home_court_by_season` | 11 |
+
+## What the data shows
+
+`home_court_by_season` measures home-court advantage across 52,542 Division I games
+played at one team's home arena:
+
+- Home teams won **64.7%** of games, by an average of **5.4 points**.
+- The advantage dropped to its lowest level in **2020-21** (61.5%, +4.4), the season when
+  most arenas had few or no fans, then returned to about 65% by 2022-23.
 
 ## Problems this handles
 
