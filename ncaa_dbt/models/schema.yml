@@ -1,0 +1,34 @@
+version: 2
+models:
+  - name: stg_game_results
+    columns:
+      - name: game_date
+        tests: [not_null]
+      - name: team
+        tests: [not_null]
+      - name: location
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['H', 'V', 'N']
+  - name: fct_games
+    description: One row per game played.
+    columns:
+      - name: game_key
+        tests: [unique, not_null]
+      - name: home_team
+        tests: [not_null]
+      - name: away_team
+        tests: [not_null]
+  - name: team_season_summary
+    tests:
+      - dbt_utils_free_unique_combo:
+          arguments:
+            columns: [season, team]
+    columns:
+      - name: games
+        tests: [not_null]
+  - name: dim_teams
+    columns:
+      - name: team
+        tests: [unique, not_null]

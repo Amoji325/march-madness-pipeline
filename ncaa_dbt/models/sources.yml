@@ -1,0 +1,8 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: game_results
+        description: One row per team per game, as published. Every game appears twice (once for each team).
+      - name: load_log
