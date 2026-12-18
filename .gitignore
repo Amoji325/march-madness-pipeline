@@ -1,0 +1,10 @@
+data/
+*.duckdb
+*.duckdb.wal
+ncaa_dbt/target/
+ncaa_dbt/logs/
+ncaa_dbt/.user.yml
+logs/
+__pycache__/
+.pytest_cache/
+.venv/
